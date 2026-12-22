@@ -5,7 +5,7 @@
 A drawing game where a player draw some masterpices for another guessing
 </p>
 
-View online [Link](https://tai.vnpsc.com/drawit).
+View online [Link](https://www.astropop.top/drawit).
 
 Demo:
 Screen: Pick a word
@@ -63,3 +63,4 @@ Screen: Spectate a game
 ## Special Thanks
 
 > - Developers : Me (Tai Le)
+> - AI-friends : Google Gemini, Claude and Perplexity
