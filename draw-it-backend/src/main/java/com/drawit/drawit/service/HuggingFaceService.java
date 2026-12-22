@@ -72,7 +72,7 @@ public class HuggingFaceService {
     private List<String> generateKeywordsFromAI(String theme, int count) {
         if (apiToken == null || apiToken.isEmpty()) return List.of();
 
-        String model = "openai/gpt-oss-20b";
+        String model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free";
 
 
         String prompt = String.format(
