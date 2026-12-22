@@ -25,9 +25,9 @@ services:
       context: .
       dockerfile: Dockerfile
     environment:
-      - VIRTUAL_HOST=tai.vnpsc.com,www.tai.vnpsc.com
+      - VIRTUAL_HOST=astropop.top,www.astropop.top
       - VIRTUAL_PATH=/drawit/api
-      - LETSENCRYPT_HOST=tai.vnpsc.com,www.tai.vnpsc.com
+      - LETSENCRYPT_HOST=astropop.top,www.astropop.top
     depends_on:
       my-redis:
         condition: service_healthy
