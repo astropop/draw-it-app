@@ -81,7 +81,7 @@ public class HuggingFaceService {
 
         Map<String, Object> requestBody = Map.of(
                 "model", model,
-                "stream", false,
+                "stream", true,
                 "messages", List.of(Map.of(
                                 "role", "user",
                                 "content", prompt
